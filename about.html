@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        About | Shirin Rao
+    </title>
+
+    <!-- external JavaScript file for menu and post-it note -->
+    <script src="menu.js"></script>
+
+    <!-- 1st external stylesheet for dropdown menu -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- 2nd external stylesheet for Google Fonts: DM Serif Display and Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- 3rd external stylesheet with my own styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- embedded styles to override above styles go here -->
+    <style>
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <a href="index.html">
+                <img src="images/logo.png" alt="Shirin Rao signature logo">
+            </a>
+        </header>
+
+        <nav> 
+            <div id="myTopnav" class="topnav">
+                <a href="index.html"> Home </a>
+                <a href="about.html" class="active"> About </a>
+                <a href="projects.html"> Projects </a>
+                <a href="Shirin_Rao_Resume.pdf" target="_blank"> Resume </a>
+                <a href="creative.html"> Creative </a>
+                <a href="#contact"> Contact </a>
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()" aria-label="Menu">
+                    <i class="fa fa-bars"></i>
+                </a>
+            </div> 
+        </nav>
+
+        <main>
+
+            <!-- intro section: photobooth strip + name + about text -->
+            <section class="about-intro">
+                <div class="about-photo">
+                    <img src="images/photobooth.png" alt="Photobooth strip of Shirin smiling in three photos" class="responsive">
+                </div>
+                <div class="about-text">
+                    <h1>
+                        <span class="hi">Hi! I'm</span>
+                        <span class="name">Shirin :)</span>
+                    </h1>
+                    <p>
+                        I'm a User Experience Designer, based in Chicago, IL.
+                    </p>
+                    <p>
+                        I'm also a student at DePaul University, currently pursuing a BSc in UX Design, with minors in Computer Science and Music Recording!
+                    </p>
+                    <h2 class="about-label"> About </h2>
+                    <p>
+                        To me, good design is something you barely notice. Unique details, with the biggest impact. An experience so effortless, it feels like a habit you've had forever. I'm passionate about designing experiences that feel personal and memorable; the kind that help people achieve what they want to do, and feel good doing it.
+                    </p>
+                    <p>
+                        Beyond design, I apply the same care in volunteering, mentorship, and planning club events. I'm happiest when I'm helping people get more out of what they're doing.
+                    </p>
+                </div>
+            </section>
+
+            <!-- what I do + toolkit section -->
+            <section class="skills">
+                <h2 class="skills-label"> What I do: </h2>
+                <ul class="pill-list">
+                    <li class="pill"> User Research </li>
+                    <li class="pill"> Wireframing </li>
+                    <li class="pill"> Prototyping </li>
+                    <li class="pill"> Front-end Coding </li>
+                </ul>
+
+                <h2 class="skills-label"> My toolkit: </h2>
+                <ul class="tool-list">
+                    <li class="tool"><img src="images/icon_figma.svg" alt=""> Figma </li>
+                    <li class="tool"><img src="images/icon_illustrator.svg" alt=""> Illustrator </li>
+                    <li class="tool"><img src="images/icon_indesign.svg" alt=""> InDesign </li>
+                    <li class="tool"><img src="images/icon_html.svg" alt=""> HTML/CSS </li>
+                    <li class="tool"><img src="images/icon_canva.svg" alt=""> Canva </li>
+                </ul>
+            </section>
+
+            <!-- stay connected section -->
+            <section id="contact">
+                <div class="contact-card">
+                    <div class="contact-left">
+                        <p class="contact-label"> Stay connected! </p>
+                        <p class="contact-email">
+                            <a href="mailto:srao24@depaul.edu"> srao24@depaul.edu </a>
+                        </p>
+                        <p class="contact-text">
+                            Love to chat? Me too! Especially about anything design. I've got some big ideas. Come say hi!
+                        </p>
+                    </div>
+                    <div class="contact-right">
+                        <p class="contact-text"> Connect with me on LinkedIn: </p>
+                        <a href="https://www.linkedin.com/in/shirin-rao-29b1833a6/" target="_blank" class="linkedin-button">
+                            <i class="fa fa-linkedin"></i> Shirin Rao <i class="fa fa-angle-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-top">
+                <div class="footer-contact">
+                    <p class="footer-label"> Stay connected! </p>
+                    <p class="footer-email">
+                        <a href="mailto:srao24@depaul.edu"> srao24@depaul.edu </a>
+                    </p>
+                    <p class="footer-text">
+                        Love to chat? Me too! Especially about anything design.<br>I've got some big ideas. Come say hi!
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <p class="footer-label"> Navigate </p>
+                    <a href="index.html"> Home </a>
+                    <a href="about.html"> About </a>
+                    <a href="projects.html"> Projects </a>
+                    <a href="#contact"> Contact Me </a>
+                </div>
+                <div class="footer-social">
+                    <p class="footer-label"> Socials </p>
+                    <a href="https://www.linkedin.com/in/shirin-rao-29b1833a6/" target="_blank" class="social-icon" aria-label="LinkedIn">
+                        <i class="fa fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-name"> Shirin Rao </p>
+                <small>
+                    &copy; 2026 Shirin Rao. All Rights Reserved.
+                </small>
+            </div>
+        </footer>
+
+    </div> <!-- end of container -->
+
+    <div id="sizeInfo"></div>
+</body>
+</html>

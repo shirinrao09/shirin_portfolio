@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        LightHub | Shirin Rao
+    </title>
+
+    <!-- external JavaScript file for menu and post-it note -->
+    <script src="menu.js"></script>
+
+    <!-- 1st external stylesheet for dropdown menu -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- 2nd external stylesheet for Google Fonts: DM Serif Display and Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- 3rd external stylesheet with my own styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- embedded styles to override above styles go here -->
+    <style>
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <a href="index.html">
+                <img src="images/logo.png" alt="Shirin Rao signature logo">
+            </a>
+        </header>
+
+        <nav>
+            <div id="myTopnav" class="topnav">
+                <a href="index.html"> Home </a>
+                <a href="about.html"> About </a>
+                <a href="projects.html" class="active"> Projects </a>
+                <a href="Shirin_Rao_Resume.pdf" target="_blank"> Resume </a>
+                <a href="creative.html"> Creative </a>
+                <a href="#contact"> Contact </a>
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()" aria-label="Menu">
+                    <i class="fa fa-bars"></i>
+                </a>
+            </div>
+        </nav>
+
+        <main>
+
+            <!-- orange title band -->
+            <section class="case-hero">
+                <a href="projects.html" class="back-link"><i class="fa fa-angle-left"></i> Back to Projects </a>
+                <p class="case-label"> Lighthouse Learning Internship </p>
+                <h1> LightHub: E-learning Website </h1>
+                <div class="case-meta">
+                    <p><strong> Timeline: </strong> June 2026 - August 2026 </p>
+                    <p><strong> Role: </strong> UX Researcher, UX Designer </p>
+                    <p><strong> Tools: </strong> Figma, FigJam, Canva </p>
+                </div>
+            </section>
+
+            <!-- overview -->
+            <section class="overview">
+                <div class="overview-text">
+                    <h2> Overview </h2>
+                    <p>
+                        LightHub is the learning platform Lighthouse Learning Group's teams use every day to take courses, track progress, and meet deadlines. Users told me it was hard to navigate, visually flat, and easy to put off. I redesigned the mobile experience to be clearer, more on-brand, and more motivating to use.
+                    </p>
+                </div>
+                <img src="images/lighthub_overview.png" alt="Redesigned LightHub screens shown on four phones: login, home, course and menu" class="responsive overview-img">
+            </section>
+
+            <!-- research question -->
+            <section class="research">
+                <h2> Research Question </h2>
+                <div class="research-card">
+                    <p>
+                        &ldquo;How can we make LightHub easier to navigate, more engaging, and more true to the Lighthouse brand for the people who use it every day?&rdquo;
+                    </p>
+                </div>
+            </section>
+
+            <!-- process: each numbered circle is a link that jumps down to its section -->
+            <section class="process" id="process">
+                <h2> Process: </h2>
+
+                <div class="steps">
+                    <a href="#user-research" class="step">
+                        <span class="step-circle"> 1 </span>
+                        <span class="step-label"> User Research </span>
+                    </a>
+                    <i class="fa fa-angle-right step-arrow"></i>
+                    <a href="#findings" class="step">
+                        <span class="step-circle"> 2 </span>
+                        <span class="step-label"> Findings &amp; Design Recommendations </span>
+                    </a>
+                    <i class="fa fa-angle-right step-arrow"></i>
+                    <a href="#ia-mapping" class="step">
+                        <span class="step-circle"> 3 </span>
+                        <span class="step-label"> IA Mapping </span>
+                    </a>
+                    <i class="fa fa-angle-right step-arrow"></i>
+                    <a href="#wireframes" class="step">
+                        <span class="step-circle"> 4 </span>
+                        <span class="step-label"> Wireframes </span>
+                    </a>
+                    <i class="fa fa-angle-right step-arrow"></i>
+                    <a href="#final-prototype" class="step">
+                        <span class="step-circle"> 5 </span>
+                        <span class="step-label"> Final Prototype </span>
+                    </a>
+                    <i class="fa fa-angle-right step-arrow"></i>
+                    <a href="#final-presentation" class="step">
+                        <span class="step-circle"> 6 </span>
+                        <span class="step-label"> Final Presentation </span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 1. user research (grey band) -->
+            <section class="case-section band-grey research-section" id="user-research">
+                <h2> User Research: </h2>
+                <p class="case-text">
+                    I started by using LightHub the way a new user would, noting first impressions and where I got stuck. I then gathered direct user data from 6 employees over 1 day through interviews. I sat down with employees from different departments around the office to learn more about how each of them use LightHub differently to accomplish their work and what inconveniences they might run into.
+                </p>
+                <img src="images/lighthub_issues.png" alt="FigJam map of the LightHub issues users told me about, grouped into six themes with problems and fixes" class="responsive case-img research-map">
+                <!-- the 6 interviewees sit on the bottom edge, with the back link on the right -->
+                <div class="research-bottom">
+                    <img src="images/lighthub_interviewees.png" alt="Six numbered person icons for the six employees I interviewed" class="interviewees">
+                    <a href="#process" class="back-to-process"> Back to Process<img src="images/icon_arrow_up.svg" alt="" class="arrow-icon"></a>
+                </div>
+            </section>
+
+            <!-- 2. findings and design recommendations (dark band) -->
+            <section class="case-section band-dark" id="findings">
+                <h2 class="findings-heading"> Findings &amp; Design Recommendations: </h2>
+                <p class="case-text">
+                    Through the interviews I conducted, I was able to narrow down my findings to <strong>4 big fixes</strong> that felt the most urgent.
+                </p>
+
+                <div class="finding">
+                    <p class="finding-number"> #1 </p>
+                    <div class="finding-body">
+                        <h3 class="finding-title"> Visual Hierarchy &amp; Card Design </h3>
+                        <div class="finding-content">
+                            <p>
+                                I noticed the UI is cluttered and hard to navigate. Cards repeat information and barely contrast with the background, spacing and margins are inconsistent, and users I later interviewed complained of getting lost with no clear way back.
+                            </p>
+                            <img src="images/lighthub_finding1.png" alt="Old LightHub course screens with messy cards marked in orange" class="responsive finding-img finding-img-1">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="finding">
+                    <p class="finding-number"> #2 </p>
+                    <div class="finding-body">
+                        <h3 class="finding-title"> Style &amp; Appearance </h3>
+                        <div class="finding-content">
+                            <p>
+                                Color use is also inconsistent: there are too many similar shades that blur together on small mobile screens, and no clear accent to draw attention to key text and CTAs. They also don't fully reflect the company's brand colors. Images further hurt the overall UX, appearing distorted or oddly cropped within their frames.
+                            </p>
+                            <img src="images/lighthub_finding2.png" alt="Old LightHub screen next to the five similar colors it uses" class="responsive finding-img finding-img-2">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="finding">
+                    <p class="finding-number"> #3 </p>
+                    <div class="finding-body">
+                        <h3 class="finding-title"> Affordances &amp; Signifiers </h3>
+                        <div class="finding-content">
+                            <p>
+                                I found the site quite difficult to navigate as a first-time user. So I wanted to make it more intuitive through intentional design decisions and deliberately placed signifiers to guide users in the right direction and improve overall efficiency. Many of the signifiers used in the existing UI don't really help with navigation and feel redundant.
+                            </p>
+                            <img src="images/lighthub_finding3.png" alt="Old LightHub screens with confusing buttons and icons circled in orange" class="responsive finding-img finding-img-3">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="finding">
+                    <!-- NOTE: this text is the same as #2 in my Figma - replace it with what I found about progress, dates and deadlines -->
+                    <p class="finding-number"> #4 </p>
+                    <div class="finding-body">
+                        <h3 class="finding-title"> Progress, Dates &amp; Deadlines </h3>
+                        <div class="finding-content">
+                            <p>
+                                Color use is also inconsistent: there are too many similar shades that blur together on small mobile screens, and no clear accent to draw attention to key text and CTAs. They also don't fully reflect the company's brand colors. Images further hurt the overall UX, appearing distorted or oddly cropped within their frames.
+                            </p>
+                            <img src="images/lighthub_finding4.png" alt="Old LightHub calendar screen with hard-to-read dates marked in orange" class="responsive finding-img finding-img-4">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="back-row findings-end">
+                    <a href="#process" class="back-to-process"> Back to Process<img src="images/icon_arrow_up.svg" alt="" class="arrow-icon"></a>
+                </div>
+            </section>
+
+            <!-- 3. information architecture mapping -->
+            <section class="case-section" id="ia-mapping">
+                <h2> Information Architecture Mapping: </h2>
+                <p class="case-text">
+                    After analysis, I used FigJam to create an IA map of the entire site to help me visualize its structure and the multiple user journeys possible.
+                </p>
+                <img src="images/lighthub_ia_map.png" alt="FigJam information architecture map of LightHub, from the login page to the main menu, subpages and user actions" class="responsive case-img ia-map">
+                <div class="back-row">
+                    <a href="#process" class="back-to-process"> Back to Process<img src="images/icon_arrow_up.svg" alt="" class="arrow-icon"></a>
+                </div>
+            </section>
+
+            <!-- 4. wireframes (grey band) -->
+            <section class="case-section band-grey" id="wireframes">
+                <h2> Wireframes: </h2>
+                <p class="case-text">
+                    This is the initial wireframe I designed on Figma to capture my ideas for redesigning LightHub.
+                </p>
+                <img src="images/lighthub_wireframes.png" alt="Five grey low-fidelity wireframes of the new LightHub phone screens" class="responsive case-img wireframes-img">
+                <div class="back-row">
+                    <a href="#process" class="back-to-process"> Back to Process<img src="images/icon_arrow_up.svg" alt="" class="arrow-icon"></a>
+                </div>
+            </section>
+
+            <!-- 5. final prototype -->
+            <section class="case-section" id="final-prototype">
+                <h2> Final Prototype: </h2>
+                <p class="case-text">
+                    Eventually, after a month of planning, iterating, and revisiting each frame multiple times, I completed my final prototype for LightHub and was ready to present it to my supervisors.
+                </p>
+                <p class="small-label"> Design systems for this project: </p>
+                <img src="images/lighthub_design_system.png" alt="LightHub design system: buttons, cards, icons, orange and grey color scales, and three font styles" class="responsive design-system">
+                <div class="back-row">
+                    <a href="#process" class="back-to-process"> Back to Process<img src="images/icon_arrow_up.svg" alt="" class="arrow-icon"></a>
+                </div>
+            </section>
+
+            <!-- before and after bands -->
+            <section class="compare band-dark">
+                <p class="compare-label"> Before: </p>
+                <img src="images/lighthub_before.png" alt="Five screens of the old LightHub mobile site" class="responsive compare-img before-img">
+            </section>
+
+            <section class="compare band-grey">
+                <p class="compare-label"> After: </p>
+                <img src="images/lighthub_after.png" alt="Six screens of my redesigned LightHub app with orange accents and clear cards" class="responsive compare-img after-img">
+            </section>
+
+            <!-- 6. final presentation -->
+            <section class="case-section" id="final-presentation">
+                <h2> Final Presentation: </h2>
+                <p class="case-text">
+                    I presented a slide show of all the work that I did to my supervisors. I spoke in detail of all the decisions I made for this design, took them through my entire process, and explained how the changes I made improve the website.
+                </p>
+                <p class="result-banner">
+                    The Lighthouse Learning Group Development Team is now working to implement this new design.
+                </p>
+                <!-- "#top" always jumps to the very top of the page -->
+                <div class="back-row">
+                    <a href="#top" class="back-to-process"> Back to Top<img src="images/icon_arrow_up.svg" alt="" class="arrow-icon"></a>
+                </div>
+            </section>
+
+            <!-- Want to see the full prototype? -->
+            <section class="case-cta" id="contact">
+                <h2> Want to see the full prototype? </h2>
+                <p class="cta-label"> Email me </p>
+                <p class="cta-email">
+                    <a href="mailto:srao24@depaul.edu"> srao24@depaul.edu </a>
+                </p>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-top">
+                <div class="footer-contact">
+                    <p class="footer-label"> Stay connected! </p>
+                    <p class="footer-email">
+                        <a href="mailto:srao24@depaul.edu"> srao24@depaul.edu </a>
+                    </p>
+                    <p class="footer-text">
+                        Love to chat? Me too! Especially about anything design-related. I've got some big ideas. Come say hi :)
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <p class="footer-label"> Navigate </p>
+                    <a href="index.html"> Home </a>
+                    <a href="about.html"> About </a>
+                    <a href="projects.html"> Projects </a>
+                    <a href="#contact"> Contact Me </a>
+                </div>
+                <div class="footer-social">
+                    <p class="footer-label"> Socials </p>
+                    <a href="https://www.linkedin.com/in/shirin-rao-29b1833a6/" target="_blank" class="social-icon" aria-label="LinkedIn">
+                        <i class="fa fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-name"> Shirin Rao </p>
+                <small>
+                    &copy; 2026 Shirin Rao. All Rights Reserved.
+                </small>
+            </div>
+        </footer>
+
+    </div> <!-- end of container -->
+
+    <div id="sizeInfo"></div>
+</body>
+</html>

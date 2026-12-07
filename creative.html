@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Creative | Shirin Rao
+    </title>
+
+    <!-- external JavaScript file for menu and post-it note -->
+    <script src="menu.js"></script>
+
+    <!-- 1st external stylesheet for dropdown menu -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- 2nd external stylesheet for Google Fonts: DM Serif Display and Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- 3rd external stylesheet with my own styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- embedded styles to override above styles go here -->
+    <style>
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <a href="index.html">
+                <img src="images/logo.png" alt="Shirin Rao signature logo">
+            </a>
+        </header>
+
+        <nav>
+            <div id="myTopnav" class="topnav">
+                <a href="index.html"> Home </a>
+                <a href="about.html"> About </a>
+                <a href="projects.html"> Projects </a>
+                <a href="Shirin_Rao_Resume.pdf" target="_blank"> Resume </a>
+                <a href="creative.html" class="active"> Creative </a>
+                <a href="#contact"> Contact </a>
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()" aria-label="Menu">
+                    <i class="fa fa-bars"></i>
+                </a>
+            </div>
+        </nav>
+
+        <main>
+
+            <!-- intro section - uses the same styles as the Projects page intro -->
+            <section class="projects-intro">
+                <p class="page-label"> Other </p>
+                <h1> Creative Work </h1>
+                <p class="intro-text">
+                    This is a collection of some of the other creative work I've made which I'm proud of.
+                </p>
+            </section>
+
+            <!-- graphic design gallery -->
+            <section class="gallery-section">
+                <h2 class="gallery-label"> Graphic Design &amp; Illustrations: </h2>
+
+                <div class="gallery gallery-design">
+                    <div class="g-col design-col-1">
+                        <div class="card art short stack-top">
+                            <img src="images/art_jellyfish.png" alt="Illustration of a pink jellyfish with yellow fish and green seaweed on a blue background" class="responsive">
+                        </div>
+                        <div class="card art short">
+                            <img src="images/art_grids.png" alt="Introduction to Grids typography booklet with black and white grid patterns" class="responsive">
+                        </div>
+                    </div>
+                    <div class="g-col design-col-2">
+                        <div class="card art design-tall">
+                            <img src="images/art_magazine.png" alt="Magazine spread about the band members of 5 Seconds of Summer" class="responsive">
+                        </div>
+                    </div>
+                    <div class="g-col design-col-3">
+                        <div class="card art design-tall">
+                            <img src="images/art_comic.png" alt="Colorful comic book page in a wooden frame" class="responsive">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- visual art gallery -->
+            <section class="gallery-section">
+                <h2 class="gallery-label"> Visual Art: </h2>
+
+                <div class="gallery gallery-art">
+                    <div class="g-col art-left">
+                        <div class="card art art-tall tall-phone">
+                            <img src="images/art_eye.png" alt="Digital painting of a close-up blue eye with white lashes" class="responsive">
+                        </div>
+                    </div>
+                    <div class="g-col art-right">
+                        <div class="g-row row-top">
+                            <div class="card art art-row-1 art-disco">
+                                <img src="images/art_disco.png" alt="Hand-made disco ball mosaic of black, white and colored tiles" class="responsive">
+                            </div>
+                            <div class="card art art-row-1 art-zebra">
+                                <img src="images/art_bw.png" alt="Black and white optical illusion drawing of swirling stripes and checkered buildings" class="responsive">
+                            </div>
+                        </div>
+                        <div class="g-row">
+                            <div class="card art art-row-2 art-gold">
+                                <img src="images/art_gold.png" alt="Gold line drawing of a room filled with swirling doodles" class="responsive">
+                            </div>
+                            <div class="card art art-row-2 art-sunset">
+                                <img src="images/art_sunset.png" alt="Photo of a sunset sky reflected in a still lake below dark hills" class="responsive">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- stay connected section -->
+            <section id="contact">
+                <div class="contact-card">
+                    <div class="contact-left">
+                        <p class="contact-label"> Stay connected! </p>
+                        <p class="contact-email">
+                            <a href="mailto:srao24@depaul.edu"> srao24@depaul.edu </a>
+                        </p>
+                        <p class="contact-text">
+                            Love to chat? Me too! Especially about anything design. I've got some big ideas. Come say hi!
+                        </p>
+                    </div>
+                    <div class="contact-right">
+                        <p class="contact-text"> Connect with me on LinkedIn: </p>
+                        <a href="https://www.linkedin.com/in/shirin-rao-29b1833a6/" target="_blank" class="linkedin-button">
+                            <i class="fa fa-linkedin"></i> Shirin Rao <i class="fa fa-angle-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-top">
+                <div class="footer-contact">
+                    <p class="footer-label"> Stay connected! </p>
+                    <p class="footer-email">
+                        <a href="mailto:srao24@depaul.edu"> srao24@depaul.edu </a>
+                    </p>
+                    <p class="footer-text">
+                        Love to chat? Me too! Especially about anything design.<br>I've got some big ideas. Come say hi!
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <p class="footer-label"> Navigate </p>
+                    <a href="index.html"> Home </a>
+                    <a href="about.html"> About </a>
+                    <a href="projects.html"> Projects </a>
+                    <a href="#contact"> Contact Me </a>
+                </div>
+                <div class="footer-social">
+                    <p class="footer-label"> Socials </p>
+                    <a href="https://www.linkedin.com/in/shirin-rao-29b1833a6/" target="_blank" class="social-icon" aria-label="LinkedIn">
+                        <i class="fa fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-name"> Shirin Rao </p>
+                <small>
+                    &copy; 2026 Shirin Rao. All Rights Reserved.
+                </small>
+            </div>
+        </footer>
+
+    </div> <!-- end of container -->
+
+    <div id="sizeInfo"></div>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Projects | Shirin Rao
+    </title>
+
+    <!-- external JavaScript file for menu and post-it note -->
+    <script src="menu.js"></script>
+
+    <!-- 1st external stylesheet for dropdown menu -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- 2nd external stylesheet for Google Fonts: DM Serif Display and Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- 3rd external stylesheet with my own styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- embedded styles to override above styles go here -->
+    <style>
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <a href="index.html">
+                <img src="images/logo.png" alt="Shirin Rao signature logo">
+            </a>
+        </header>
+
+        <nav>
+            <div id="myTopnav" class="topnav">
+                <a href="index.html"> Home </a>
+                <a href="about.html"> About </a>
+                <a href="projects.html" class="active"> Projects </a>
+                <a href="Shirin_Rao_Resume.pdf" target="_blank"> Resume </a>
+                <a href="creative.html"> Creative </a>
+                <a href="#contact"> Contact </a>
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()" aria-label="Menu">
+                    <i class="fa fa-bars"></i>
+                </a>
+            </div>
+        </nav>
+
+        <main>
+
+            <!-- intro section: label + page title + short intro -->
+            <section class="projects-intro">
+                <p class="page-label"> UX Design </p>
+                <h1> Projects </h1>
+                <p class="intro-text">
+                    Some of my favorite UX work from the past year, and the thinking behind it.
+                </p>
+            </section>
+
+            <!-- project list - uses the same .card and .card-info styles as the homepage cards -->
+            <section class="project-list">
+
+                <a href="lighthub.html" class="card project-card">
+                    <img src="images/lighthub_banner.png" alt="LightHub e-learning website screens shown on several phones" class="responsive">
+                    <div class="card-info">
+                        <p class="label"> Lighthouse Learning Internship </p>
+                        <h3> LightHub: <br>E-learning Website </h3>
+                        <p class="label"> May 2026 - June 2026 </p>
+                    </div>
+                </a>
+
+                <div class="card project-card">
+                    <img src="images/debuzz_banner.png" alt="DeBuzz widgets shown on a row of iPhone home screens" class="responsive">
+                    <div class="card-info">
+                        <p class="label"> UX Design &amp; Branding </p>
+                        <h3> DeBuzz: Social Media <br>App Design </h3>
+                        <p class="label"> January 2026 - February 2026 </p>
+                    </div>
+                </div>
+
+                <div class="card project-card">
+                    <img src="images/flora_banner.png" alt="Flora cafe website shown on a laptop screen" class="responsive">
+                    <div class="card-info">
+                        <p class="label"> UX Design &amp; Prototyping </p>
+                        <h3> Flora: Cafe Website </h3>
+                        <p class="label"> September 2025 - October 2025 </p>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- stay connected section -->
+            <section id="contact">
+                <div class="contact-card">
+                    <div class="contact-left">
+                        <p class="contact-label"> Stay connected! </p>
+                        <p class="contact-email">
+                            <a href="mailto:srao24@depaul.edu"> srao24@depaul.edu </a>
+                        </p>
+                        <p class="contact-text">
+                            Love to chat? Me too! Especially about anything design. I've got some big ideas. Come say hi!
+                        </p>
+                    </div>
+                    <div class="contact-right">
+                        <p class="contact-text"> Connect with me on LinkedIn: </p>
+                        <a href="https://www.linkedin.com/in/shirin-rao-29b1833a6/" target="_blank" class="linkedin-button">
+                            <i class="fa fa-linkedin"></i> Shirin Rao <i class="fa fa-angle-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-top">
+                <div class="footer-contact">
+                    <p class="footer-label"> Stay connected! </p>
+                    <p class="footer-email">
+                        <a href="mailto:srao24@depaul.edu"> srao24@depaul.edu </a>
+                    </p>
+                    <p class="footer-text">
+                        Love to chat? Me too! Especially about anything design.<br>I've got some big ideas. Come say hi!
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <p class="footer-label"> Navigate </p>
+                    <a href="index.html"> Home </a>
+                    <a href="about.html"> About </a>
+                    <a href="projects.html"> Projects </a>
+                    <a href="#contact"> Contact Me </a>
+                </div>
+                <div class="footer-social">
+                    <p class="footer-label"> Socials </p>
+                    <a href="https://www.linkedin.com/in/shirin-rao-29b1833a6/" target="_blank" class="social-icon" aria-label="LinkedIn">
+                        <i class="fa fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-name"> Shirin Rao </p>
+                <small>
+                    &copy; 2026 Shirin Rao. All Rights Reserved.
+                </small>
+            </div>
+        </footer>
+
+    </div> <!-- end of container -->
+
+    <div id="sizeInfo"></div>
+</body>
+</html>

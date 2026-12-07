@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Shirin Rao | UX Designer
+    </title>
+
+    <!-- external JavaScript file for menu and post-it note -->
+    <script src="menu.js"></script>
+
+    <!-- 1st external stylesheet for dropdown menu -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- 2nd external stylesheet for Google Fonts: DM Serif Display and Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- 3rd external stylesheet with my own styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- embedded styles to override above styles go here -->
+    <style>
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <a href="index.html">
+                <img src="images/logo.png" alt="Shirin Rao signature logo">
+            </a>
+        </header>
+
+        <nav> 
+            <div id="myTopnav" class="topnav">
+                <a href="index.html" class="active"> Home </a>
+                <a href="about.html"> About </a>
+                <a href="projects.html"> Projects </a>
+                <a href="Shirin_Rao_Resume.pdf" target="_blank"> Resume </a>
+                <a href="creative.html"> Creative </a>
+                <a href="#contact"> Contact </a>
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                    <i class="fa fa-bars"></i>
+                </a>
+            </div> 
+        </nav>
+
+        <main>
+
+            <!-- hero section -->
+            <article class="hero">
+                <p class="portfolio-label">
+                    - Portfolio -
+                </p>
+                <h1>
+                    Shirin Rao
+                </h1>
+                <div class="hero-info">
+                    <p> UX Designer </p>
+                    <p> Chicago, IL </p>
+                </div>
+                <img src="images/shirin.png" alt="Shirin Rao smiling, wearing a white knit sweater" class="responsive hero-photo">
+                <p class="tagline">
+                    A creative story-teller, living life outside the box, endlessly curious of how people view the world around them.
+                </p>
+            </article>
+
+            <!-- highlighted projects section -->
+            <section>
+                <div class="section-head">
+                    <div>
+                        <p class="label"> Highlighted </p>
+                        <h2> Projects </h2>
+                    </div>
+                    <a href="projects.html" class="button"> See more &gt; </a>
+                </div>
+
+                <div class="cards two-cards">
+                    <div class="card">
+                        <img src="images/lighthub_card.png" alt="LightHub e-learning website shown on phone and laptop screens" class="responsive">
+                        <div class="card-info">
+                            <p class="label"> Lighthouse Learning Internship </p>
+                            <h3> LightHub: E-learning Website </h3>
+                            <p class="label"> April 2026 - June 2026 </p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/debuzz_card.png" alt="DeBuzz widgets shown on three iPhone home screens" class="responsive">
+                        <div class="card-info">
+                            <p class="label"> UX Design & Branding </p>
+                            <h3> DeBuzz: Social Media App </h3>
+                            <p class="label"> January 2026 - February 2026 </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- creative work section -->
+            <section>
+                <div class="section-head">
+                    <div>
+                        <p class="label"> Beyond UX </p>
+                        <h2> Creative Work </h2>
+                    </div>
+                    <a href="creative.html" class="button"> See more &gt; </a>
+                </div>
+
+                <div class="cards three-cards">
+                    <div class="card">
+                        <img src="images/creative_1.png" alt="Creative work sample 1" class="responsive">
+                    </div>
+                    <div class="card">
+                        <img src="images/creative_2.png" alt="Creative work sample 2" class="responsive">
+                    </div>
+                    <div class="card">
+                        <img src="images/creative_3.png" alt="Creative work sample 3" class="responsive">
+                    </div>
+                </div>
+            </section>
+
+            <!-- stay connected section -->
+            <section id="contact">
+                <div class="contact-card">
+                    <div class="contact-left">
+                        <p class="contact-label"> Stay connected! </p>
+                        <p class="contact-email">
+                            <a href="mailto:srao24@depaul.edu"> srao24@depaul.edu </a>
+                        </p>
+                        <p class="contact-text">
+                            Love to chat? Me too! Especially about anything design. I've got some big ideas. Come say hi!
+                        </p>
+                    </div>
+                    <div class="contact-right">
+                        <p class="contact-text"> Connect with me on LinkedIn: </p>
+                        <a href="https://www.linkedin.com/in/shirin-rao-29b1833a6/" target="_blank" class="linkedin-button">
+                            <i class="fa fa-linkedin"></i> Shirin Rao <i class="fa fa-angle-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-top">
+                <div class="footer-contact">
+                    <p class="footer-label"> Stay connected! </p>
+                    <p class="footer-email">
+                        <a href="mailto:srao24@depaul.edu"> srao24@depaul.edu </a>
+                    </p>
+                    <p class="footer-text">
+                        Love to chat? Me too! Especially about anything design.<br>I've got some big ideas. Come say hi!
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <p class="footer-label"> Navigate </p>
+                    <a href="index.html"> Home </a>
+                    <a href="about.html"> About </a>
+                    <a href="projects.html"> Projects </a>
+                    <a href="#contact"> Contact Me </a>
+                </div>
+                <div class="footer-social">
+                    <p class="footer-label"> Socials </p>
+                    <a href="https://www.linkedin.com/in/shirin-rao-29b1833a6/" target="_blank" class="social-icon">
+                        <i class="fa fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-name"> Shirin Rao </p>
+                <small>
+                    &copy; 2026 Shirin Rao. All Rights Reserved.
+                </small>
+            </div>
+        </footer>
+
+    </div> <!-- end of container -->
+
+    <div id="sizeInfo"></div>
+</body>
+</html>

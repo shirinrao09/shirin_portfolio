@@ -1,0 +1,1899 @@
+/* CSS for the yellow post-it note */
+div#sizeInfo {position: fixed;
+    box-sizing: border-box;
+    background-color: yellow;
+    width: 100px;
+    height: 50px;
+    bottom: 0px;
+    right: 0px;
+    z-index: 999;
+    display: none; /* change block to none when you no longer want the post-it note */}
+
+/* 
+***************************************
+CSS for dropdown menu
+***************************************
+ */
+.topnav {
+    overflow: hidden;
+    background-color: #FEFCF6; /* EDIT the background-color of the navigation bar */
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+.topnav a {
+    float: left;
+    display: block;
+    text-align: center;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 10px;
+    padding-bottom: 7px;
+    text-decoration: none;
+    font-size: 14px;
+    border-bottom: 3px solid transparent;
+  }
+
+.topnav a:link, .topnav a:visited {color: #3B2A20; /* EDIT the color of the navigation text */
+                                  font-style: normal;}
+
+.topnav a:hover {background-color: #FEFCF6; /* EDIT the color when you mouse over the buttons */
+    color: #3B2A20; /* EDIT the color when you mouse over the text */
+    border-bottom: 3px solid #F5B942;}
+
+.topnav a:active {background-color: #FEFCF6;
+    color: #8896F9;
+    border-bottom: 3px solid #8896F9;}
+
+  
+/* style if you want to have an active class for your buttons
+You would apply this class like this <a href="link.html" class="active">My Link </a>
+If you don't want to do this, you can ignore this code */
+.topnav a.active {
+    background-color: #FEFCF6; /* background-color for the active button */
+    color: #3B2A20; /* text color for the active button */
+    border-bottom: 3px solid #F5B942;
+  }
+  
+.topnav .icon {
+    display: none;
+}
+  
+@media screen and (max-width: 660px) {
+    .topnav {display: table;
+      margin-left: auto;
+      margin-right: 6px;}
+    .topnav a:not(.icon) {display: none;}
+    .topnav a.icon {
+      float: right;
+      display: block;
+      position: relative;
+      box-sizing: content-box;
+      width: 26px;
+      height: 56px;
+      padding-top: 0px;
+      padding-bottom: 0px;
+      padding-left: 18px;
+      padding-right: 18px;
+    }
+    .topnav a.icon i {display: none;}
+    .topnav a.icon::before {
+      content: "";
+      position: absolute;
+      left: 18px;
+      top: calc(50% - 5px);
+      width: 26px;
+      height: 2px;
+      background-color: #1A1917;
+      box-shadow: 0px 10px 0px #1A1917;
+    }
+    .topnav a.icon:link, .topnav a.icon:visited, .topnav a.icon:hover {
+      background-color: transparent;
+      color: #1A1917;
+      border-bottom: 3px solid transparent;
+    }
+}
+  
+@media screen and (max-width: 660px) {
+    .topnav.responsive {position: absolute;
+      top: 60px;
+      left: 0px;
+      right: 0px;
+      margin: 0px;
+      display: block;
+      overflow: visible;
+      border-bottom: 1px solid #E6E3DA;
+      box-shadow: 0px 10px 16px rgba(0,0,0,0.10);}
+    .topnav.responsive .icon {
+      position: absolute;
+      right: 6px;
+      top: -60px;
+    }
+  
+    .topnav.responsive a:not(.icon) {
+      float: none;
+      display: block;
+      text-align: left;
+      font-size: 18px;
+      padding-top: 16px;
+      padding-bottom: 16px;
+      padding-left: 24px;
+      border-bottom: 1px solid #E6E3DA;
+    }
+
+    .topnav.responsive a:not(.icon):hover {background-color: #F2EFE6;}
+
+    .topnav.responsive a.active {border-left: 4px solid #F5B942;
+      padding-left: 20px;
+      font-weight: 600;}
+}
+
+/* 
+***************************************
+start our own CSS here 
+***************************************
+*/
+
+/* small - default - less than 501px - no media query */
+html {scroll-behavior: smooth;}
+
+body {background-color: #FEFCF6;
+    margin: 0px;}
+
+.container {position: static;
+    box-sizing: border-box;
+    background-color: #FEFCF6;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;}
+
+header {position: sticky;
+    top: 0px;
+    z-index: 20;
+    box-sizing: border-box;
+    height: 60px;
+    padding-top: 10px;
+    padding-left: 24px;
+    background-color: #FEFCF6;
+    border-bottom: 1px solid #E6E3DA;}
+
+header img {height: 38px;
+    width: auto;}
+
+nav {position: sticky;
+    top: 0px;
+    margin-top: -60px;
+    z-index: 20;
+    box-sizing: border-box;
+    height: 60px;
+    padding-top: 0px;
+    pointer-events: none;}
+
+.topnav {pointer-events: auto;}
+
+main {display: block;}
+
+#contact {scroll-margin-top: 70px;}
+
+article {position: static;
+    box-sizing: border-box;
+    padding-top: 0px;
+    padding-right: 0px;
+    padding-bottom: 0px;
+    padding-left: 0px;}
+
+section {position: static;
+    box-sizing: border-box;
+    padding-top: 30px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+    padding-left: 20px;}
+
+footer {position: static;
+    box-sizing: border-box;
+    background-color: #1A1917;
+    height: auto;}
+
+h1 {font-family: 'DM Serif Display', serif;
+    font-weight: normal;}
+
+h2 {font-family: 'DM Serif Display', serif;
+    font-weight: normal;
+    font-size: 32px;
+    margin-top: 0px;
+    margin-bottom: 0px;}
+
+h3 {font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    margin-top: 6px;
+    margin-bottom: 6px;
+    color: #3B2A20;}
+
+p, blockquote {font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 16px;
+    line-height: 22px;}
+
+small {font-size: 12px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #1A1917;}
+
+a:link {color: #1A1917;}
+
+a:visited {color: #1A1917;}
+
+a:hover {color: #8896F9;
+    text-decoration: none;}
+
+a:active {color: #F5B942;
+    font-style: italic;}
+
+img.responsive {width: 100%;
+    height: auto;
+    display: block;}
+
+/* hero bg image */
+.hero {position: relative;
+    background-color: #8896F9;
+    background-image: url(images/hero_bg.png);
+    background-size: auto 100%;
+    background-repeat: repeat-x;
+    background-position: center bottom;
+    text-align: center;
+    padding-top: 30px;
+    overflow: hidden;}
+
+/* name, title + city, tagline, photo */
+.hero h1 {font-size: 12.5vw; /* scales so "SHIRIN RAO" fills the phone width */
+    line-height: 1;
+    text-transform: uppercase;
+    color: #FEFCF6;
+    margin-top: 8px;
+    margin-bottom: 0px;}
+
+p.portfolio-label {font-size: 14px;
+    letter-spacing: 3px;
+    color: #FFD05C;
+    margin-top: 0px;
+    margin-bottom: 0px;}
+
+.hero-info {display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;}
+
+.hero-info p {font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #FFD05C;
+    margin-top: 12px;
+    margin-bottom: 0px;}
+
+/* small yellow dot between "UX Designer" and "Chicago, IL" */
+.hero-info p + p::before {content: "";
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: #F5B942;
+    vertical-align: middle;
+    margin-left: 12px;
+    margin-right: 12px;
+    position: relative;
+    top: -2px;}
+
+.tagline {position: absolute;
+    z-index: 3;
+    left: 6%;
+    width: 36%;
+    bottom: 32vw; /* about shoulder height, so the text sits besides head */
+    font-size: 13px;
+    line-height: 19px;
+    text-align: left;
+    color: #FFF3CC;
+    text-shadow: 0px 1px 3px rgba(26,25,23,0.25);
+    margin: 0px;
+    padding: 0px;}
+
+/* short yellow line above the tagline */
+.tagline::before {content: "";
+    display: block;
+    width: 28px;
+    height: 3px;
+    border-radius: 2px;
+    background-color: #F5B942;
+    margin-bottom: 10px;}
+
+img.hero-photo {position: relative;
+    left: 66%;
+    transform: translateX(-50%);
+    width: auto;
+    height: 74vw;
+    max-width: none;
+    margin-top: 22px;
+    margin-left: 0px;
+    margin-right: 0px;}
+
+/* move the glow in the background so it stays behind my photo */
+.hero {background-position: calc(50% + 16vw) bottom;}
+
+/* section headings and buttons */
+.section-head {display: flex;
+    justify-content: space-between;
+    align-items: center;}
+
+p.label {font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #6B6560;
+    margin-top: 0px;
+    margin-bottom: 0px;}
+
+a.button:link, a.button:visited {background-color: #F5B942;
+    color: #FFFFFF;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    padding-top: 10px;
+    padding-right: 24px;
+    padding-bottom: 10px;
+    padding-left: 24px;
+    border-radius: 24px;}
+
+a.button:hover {background-color: #1A1917;
+    color: #F5B942;}
+
+a.button:active {background-color: #8896F9;
+    color: #FFFFFF;
+    font-style: normal;}
+
+/* cards */
+.cards {margin-top: 20px;}
+
+.card {position: relative;
+    margin-bottom: 20px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;}
+
+.card-info {position: absolute;
+    box-sizing: border-box;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 82%;
+    min-height: 49%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 12px 8px;
+    text-align: center;
+    background-color: rgba(255,253,248,0.82);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    border-radius: 18px;
+    transition: transform 0.3s ease;}
+
+/* card hover - card + font grows a little */
+@media (hover: hover) {
+
+.card:hover {transform: scale(1.04);
+    z-index: 5;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.35);}
+
+.card:hover .card-info {transform: translate(-50%, -50%) scale(1.1);}
+
+}
+
+/* contact card */
+.contact-card {box-sizing: border-box;
+    background-color: #1A1917;
+    border-radius: 28px;
+    padding: 28px 24px;}
+
+.contact-label, .footer-label {font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #F5B942;
+    margin-top: 0px;
+    margin-bottom: 6px;}
+
+.contact-card .contact-label {color: #FEFCF6;}
+
+.contact-email, .footer-email {font-family: 'DM Serif Display', serif;
+    font-size: 24px;
+    line-height: 30px;
+    margin-top: 0px;
+    margin-bottom: 15px;}
+
+.contact-email a:link, .contact-email a:visited {color: #8896F9;
+    text-decoration: none;}
+
+.footer-email a:link, .footer-email a:visited {color: #FEFCF6;
+    text-decoration: none;}
+
+.contact-email a:hover, .footer-email a:hover {color: #F5B942;}
+
+.contact-text, .footer-text {font-size: 13px;
+    line-height: 19px;
+    color: #FEFCF6;
+    margin-top: 0px;
+    margin-bottom: 15px;}
+
+a.linkedin-button:link, a.linkedin-button:visited {display: inline-block;
+    background-color: #FEFCF6;
+    color: #8896F9;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    border-radius: 25px;}
+
+.linkedin-button .fa-linkedin {display: inline-block;
+    width: 28px;
+    height: 28px;
+    line-height: 28px;
+    text-align: center;
+    border-radius: 50%;
+    background-color: #8896F9;
+    color: #FEFCF6;
+    font-size: 16px;
+    margin-right: 10px;}
+
+a.linkedin-button:hover {background-color: #F5B942;
+    color: #1A1917;}
+
+a.linkedin-button:active {background-color: #8896F9;
+    color: #FEFCF6;
+    font-style: normal;}
+
+/* footer */
+.footer-top {padding-top: 30px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;}
+
+.footer-links, .footer-social, .footer-contact {margin-bottom: 20px;}
+
+.footer-links a {display: block;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    line-height: 24px;
+    text-decoration: none;}
+
+.footer-links a:link, .footer-links a:visited {color: #FEFCF6;}
+
+.footer-links a:hover {color: #F5B942;}
+
+.footer-links a:active {color: #8896F9;}
+
+a.social-icon:link, a.social-icon:visited {display: block;
+    box-sizing: border-box;
+    width: 30px;
+    height: 30px;
+    padding-top: 5px;
+    text-align: center;
+    background-color: #4A4744;
+    color: #FEFCF6;
+    border-radius: 50%;}
+
+a.social-icon:hover {background-color: #F5B942;
+    color: #1A1917;}
+
+.footer-bottom {display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F5B942;
+    padding-top: 12px;
+    padding-right: 20px;
+    padding-bottom: 12px;
+    padding-left: 20px;}
+
+.footer-name {font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #1A1917;
+    margin: 0px;}
+
+/* extra small phones - 400px and under: smaller caption and a bit more room above the photo */
+@media (max-width: 400px) {
+
+.tagline {font-size: 12px;
+    line-height: 17px;
+    width: 38%;
+    left: 5%;}
+
+img.hero-photo {margin-top: 60px;}
+
+}
+
+/* medium - 501 to 660px */
+@media (min-width: 501px) {
+
+.hero h1 {font-size: 62px;}
+
+.hero-info p {font-size: 15px;}
+
+.tagline {font-size: 15px;
+    line-height: 22px;
+    width: 34%;}
+
+section {padding-left: 30px;
+    padding-right: 30px;}
+
+.two-cards, .three-cards {display: flex;
+    gap: 50px;}
+
+.card {flex: 1;
+    margin-bottom: 0px;}
+
+.card-info {width: 82%;
+    padding: 6px;}
+
+.card-info h3 {font-size: 14px;}
+
+.contact-email {font-size: 28px;}
+
+}
+
+/* large - 661 to 999px */
+@media (min-width: 661px) {
+
+.container {width: 100%;}
+
+header {height: 70px;
+    padding-top: 12px;
+    padding-left: 40px;
+    border-bottom: none;}
+
+header img {height: 44px;}
+
+#contact {scroll-margin-top: 80px;}
+
+nav {margin-top: -70px;
+    height: 70px;}
+
+.topnav {display: table;
+    margin-left: auto;
+    margin-right: 30px;
+    padding-top: 20px;
+    pointer-events: auto;}
+
+.hero {height: 440px;
+    padding-top: 0px;
+    background-position: center bottom;}
+
+.hero h1 {position: absolute;
+    top: 30px;
+    left: 0px;
+    width: 100%;
+    font-size: 80px;
+    margin-top: 0px;}
+
+p.portfolio-label {position: absolute;
+    top: 8px;
+    left: 0px;
+    width: 100%;}
+
+.hero-info {position: absolute;
+    top: 130px;
+    left: 8%;
+    right: 8%;
+    padding: 0px;
+    justify-content: space-between;
+    z-index: 3;}
+
+.hero-info p {letter-spacing: 0px;
+    margin-top: 10px;}
+
+.hero-info p + p::before {content: none;} /* no dot on large screens */
+
+img.hero-photo {position: absolute;
+    top: auto;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    height: 84%;
+    max-width: none;
+    margin: 0px;
+    z-index: 2;}
+
+.tagline {position: absolute;
+    bottom: 40px;
+    left: 8%;
+    width: 26%;
+    max-width: none;
+    margin: 0px;
+    padding: 0px;
+    line-height: 21px;
+    text-align: left;
+    z-index: 3;}
+
+.tagline::before {content: none;}
+
+.tagline {font-size: 15px; text-shadow: none;}
+
+section {padding-left: 40px;
+    padding-right: 40px;}
+
+.contact-card {display: flex;
+    justify-content: space-between;
+    align-items: flex-end;}
+
+.contact-left {width: 55%;}
+
+.contact-right {width: 40%;
+    text-align: center;}
+
+.footer-top {display: flex;
+    justify-content: space-between;
+    padding-left: 40px;
+    padding-right: 40px;}
+
+.footer-contact {width: 45%;}
+
+.footer-bottom {padding-left: 40px;
+    padding-right: 40px;}
+
+}
+
+/* extra large - 1000px and up */
+@media (min-width: 1000px) {
+
+.container {position: relative;
+    width: 100%;}
+
+header {height: min(8.65vw, 13.321vh);
+    padding-top: min(2.5vw, 3.85vh);
+    padding-left: 0px;
+    box-sizing: border-box;}
+
+header a {display: block;
+    margin-left: 7%;}
+
+header img {height: min(3.7vw, 5.698vh);}
+
+nav {top: 0px;
+    margin-top: max(-8.65vw, -13.321vh);
+    height: min(8.65vw, 13.321vh);}
+
+.topnav {margin-right: 7%;
+    padding-top: min(3.2vw, 4.928vh);}
+
+.topnav a {font-size: min(1.25vw, 1.925vh);
+    line-height: 1.2;
+    padding-top: min(0.5vw, 0.77vh);
+    padding-bottom: min(0.5vw, 0.77vh);
+    padding-left: min(1.2vw, 1.848vh);
+    padding-right: min(1.2vw, 1.848vh);}
+
+.hero {height: min(51.3vw, 79.002vh);}
+
+.hero h1 {top: min(9.4vw, 14.476vh);
+    font-size: min(14vw, 21.56vh);}
+
+p.portfolio-label {top: min(6.6vw, 10.164vh);
+    font-size: min(1.8vw, 2.772vh);
+    line-height: 1.4;
+    letter-spacing: min(0.3vw, 0.462vh);}
+
+.hero-info {top: min(23.8vw, 36.652vh);
+    left: calc(50% - min(36.6vw, 56.364vh));
+    right: calc(50% - min(36.6vw, 56.364vh));}
+
+.hero-info p {font-size: min(1.85vw, 2.849vh);
+    line-height: 1.4;
+    font-weight: 600;
+    margin: 0px;}
+
+.tagline {font-size: min(1.25vw, 1.925vh);
+    line-height: min(1.72vw, 2.649vh);
+    width: min(19vw, 29.26vh);
+    bottom: min(7.8vw, 12.012vh);
+    left: calc(50% - min(36.6vw, 56.364vh));}
+
+section {padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 14%;
+    padding-right: 14%;}
+
+.hero + section {padding-top: min(12vw, 18.48vh);}
+
+h2 {font-size: 40px;}
+
+a.button:link, a.button:visited {font-size: 1.45vw;
+    padding-top: 0.75vw;
+    padding-bottom: 0.75vw;
+    padding-left: 2.1vw;
+    padding-right: 2.1vw;}
+
+.card-info h3 {font-size: 1.5vw;}
+
+#contact {padding-bottom: 11.8vw;
+    scroll-margin-top: min(9.5vw, 14.63vh);}
+
+/* contact card - sizes in vw to match the Figma frame */
+.contact-card {display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    min-height: 28vw;
+    padding-top: 5.6vw;
+    padding-right: 7.3vw;
+    padding-bottom: 6vw;
+    padding-left: 6.2vw;
+    border-radius: 3.1vw;}
+
+.contact-left {width: 50%;
+    display: flex;
+    flex-direction: column;}
+
+.contact-label {font-size: 1.17vw;
+    line-height: 1.6vw;
+    margin-bottom: 0.4vw;}
+
+.contact-email {font-size: 4.1vw;
+    line-height: 1.15;
+    margin-bottom: 0px;}
+
+.contact-card .contact-text {font-size: 1.23vw;
+    line-height: 1.8vw;
+    width: 24vw;
+    margin-top: auto;
+    margin-bottom: 0px;}
+
+.contact-right {display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    width: 20.8vw;}
+
+.contact-right .contact-text {font-size: 1.2vw;
+    line-height: 1.6vw;
+    margin-top: 0px;
+    margin-bottom: 2vw;}
+
+a.linkedin-button:link, a.linkedin-button:visited {display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    width: 20.8vw;
+    height: 5.2vw;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    padding-left: 2.3vw;
+    padding-right: 3vw;
+    border-radius: 2.6vw;
+    font-size: 1.4vw;}
+
+.linkedin-button .fa-linkedin {width: 2.8vw;
+    height: 2.8vw;
+    line-height: 2.8vw;
+    font-size: 1.6vw;
+    margin-right: 1.6vw;}
+
+.linkedin-button .fa-angle-right {margin-left: auto;
+    font-size: 2.4vw;}
+
+/* footer */
+.footer-top {display: flex;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    min-height: 22vw;
+    padding-top: 4.8vw;
+    padding-right: 11%;
+    padding-bottom: 2vw;
+    padding-left: 11%;}
+
+.footer-contact {width: 62.9%;
+    margin-bottom: 0px;}
+
+.footer-links {width: 23.7%;
+    margin-bottom: 0px;}
+
+.footer-social {flex: 1;
+    margin-bottom: 0px;}
+
+.footer-label {font-size: 1.2vw;
+    line-height: 1.6vw;
+    margin-bottom: 0.5vw;}
+
+.footer-links .footer-label {margin-bottom: 1.6vw;}
+
+.footer-social .footer-label {margin-bottom: 1.3vw;}
+
+.footer-email {font-size: 3.2vw;
+    line-height: 1.2;
+    margin-bottom: 0px;}
+
+.footer-text {font-size: 1.1vw;
+    line-height: 1.85vw;
+    margin-top: 3.6vw;
+    margin-bottom: 0px;}
+
+.footer-links a {font-size: 1.6vw;
+    line-height: 2.5vw;}
+
+a.social-icon:link, a.social-icon:visited {display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.8vw;
+    height: 2.8vw;
+    padding-top: 0px;
+    font-size: 1.4vw;}
+
+.footer-bottom {height: 5vw;
+    box-sizing: border-box;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    padding-left: 11%;
+    padding-right: 11%;}
+
+.footer-name {font-size: 1.65vw;}
+
+.footer-bottom small {font-size: 1.2vw;}
+
+}
+
+
+
+/* 
+***************************************
+CSS for the ABOUT page (about.html)
+***************************************
+*/
+
+/* small - default - less than 501px - no media query */
+.about-intro {box-sizing: border-box;
+    padding-top: 30px;
+    padding-right: 24px;
+    padding-bottom: 20px;
+    padding-left: 24px;}
+
+.about-photo {width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;}
+
+.about-photo img {transform: rotate(-6deg);} /* tilts the photobooth strip */
+
+.about-text h1 {line-height: 1.05;
+    margin-top: 0px;
+    margin-bottom: 25px;}
+
+.about-text .hi {display: block;
+    font-family: 'DM Serif Display', serif;
+    font-weight: normal;
+    font-size: 30px;
+    color: #1A1917;}
+
+.about-text .name {display: block;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: 46px;
+    color: #8896F9;}
+
+.about-text p {font-size: 15px;
+    line-height: 24px;
+    color: #1A1917;
+    margin-top: 0px;
+    margin-bottom: 14px;}
+
+h2.about-label {font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #F5B942;
+    margin-top: 30px;
+    margin-bottom: 12px;}
+
+/* what I do + toolkit */
+.skills {box-sizing: border-box;
+    text-align: center;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+    padding-left: 20px;}
+
+h2.skills-label {font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #1A1917;
+    margin-top: 35px;
+    margin-bottom: 20px;}
+
+ul.pill-list, ul.tool-list {list-style: none;
+    margin: 0px;
+    padding: 0px;}
+
+li.pill {display: inline-block;
+    background-color: #F5B942;
+    color: #FFFFFF;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    padding-top: 10px;
+    padding-right: 22px;
+    padding-bottom: 10px;
+    padding-left: 22px;
+    margin: 0px 8px 14px 8px;
+    border-radius: 30px;
+    box-shadow: 0px 3px 6px rgba(0,0,0,0.25);}
+
+li.tool {display: inline-block;
+    background-color: #FFFFFF;
+    color: #8896F9;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding-top: 8px;
+    padding-right: 18px;
+    padding-bottom: 8px;
+    padding-left: 14px;
+    margin: 0px 6px 14px 6px;
+    border-radius: 30px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.2);}
+
+li.tool img {width: 22px;
+    height: 22px;
+    vertical-align: middle;
+    margin-right: 8px;}
+
+li.pill:hover {position: relative;
+    top: -1px;
+    box-shadow: 0px 5px 9px rgba(0,0,0,0.25);}
+
+li.tool:hover {position: relative;
+    top: -1px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.22);}
+
+/* medium - 501 to 660px */
+@media (min-width: 501px) {
+
+.about-photo {width: 45%;}
+
+.about-text .hi {font-size: 34px;}
+
+.about-text .name {font-size: 56px;}
+
+.about-text p {font-size: 16px;}
+
+.skills {padding-left: 30px;
+    padding-right: 30px;}
+
+}
+
+/* large - 661 to 999px */
+@media (min-width: 661px) {
+
+.about-intro {display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: 50px;
+    padding-right: 40px;
+    padding-left: 40px;}
+
+.about-photo {width: 22%;
+    min-width: 220px;
+    max-width: 260px;
+    margin-top: 20px;}
+
+.about-text {width: 58%;}
+
+.about-text .hi {font-size: 32px;}
+
+.about-text .name {font-size: 52px;}
+
+.skills {padding-left: 40px;
+    padding-right: 40px;}
+
+}
+
+/* extra large - 1000px and up */
+@media (min-width: 1000px) {
+
+.about-intro {padding-top: 60px;
+    padding-right: 11%;
+    padding-left: 11%;}
+
+.about-photo {width: 22%;
+    min-width: 220px;
+    max-width: 260px;
+    margin-top: 20px;}
+
+.about-text {width: 54%;}
+
+.about-text h1 {margin-bottom: 60px;}
+
+.about-text .hi {font-size: 40px;}
+
+.about-text .name {font-size: 68px;}
+
+.about-text p {font-size: 17px;
+    line-height: 28px;}
+
+h2.about-label {font-size: 18px;
+    margin-top: 45px;}
+
+.skills {padding-left: 11%;
+    padding-right: 11%;}
+
+h2.skills-label {font-size: 18px;
+    margin-top: 70px;
+    margin-bottom: 28px;}
+
+li.pill {font-size: 17px;
+    padding-top: 13px;
+    padding-right: 28px;
+    padding-bottom: 13px;
+    padding-left: 28px;
+    margin: 0px 10px 14px 10px;}
+
+li.tool {font-size: 16px;
+    padding-top: 10px;
+    padding-right: 22px;
+    padding-left: 16px;
+    margin: 0px 8px 14px 8px;}
+
+li.tool img {width: 26px;
+    height: 26px;}
+
+}
+
+/* extra extra large - 1400px and up */
+@media (min-width: 1400px) {
+
+.about-text .hi {font-size: 48px;}
+
+.about-text .name {font-size: 88px;}
+
+.about-text p {font-size: 19px;
+    line-height: 31px;}
+
+h2.about-label {font-size: 22px;}
+
+h2.skills-label {font-size: 22px;}
+
+li.pill {font-size: 20px;}
+
+li.tool {font-size: 18px;}
+
+}
+
+/*
+***************************************
+CSS for the PROJECTS page (projects.html)
+***************************************
+*/
+
+/* small - default - less than 501px - no media query */
+.projects-intro {box-sizing: border-box;
+    padding-top: 30px;
+    padding-right: 24px;
+    padding-bottom: 0px;
+    padding-left: 24px;}
+
+p.page-label {font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #3B2A20;
+    margin-top: 0px;
+    margin-bottom: 0px;}
+
+.projects-intro h1 {font-size: 46px;
+    line-height: 1.1;
+    color: #1A1917;
+    margin-top: 0px;
+    margin-bottom: 14px;}
+
+p.intro-text {font-size: 14px;
+    line-height: 22px;
+    color: #1A1917;
+    margin-top: 0px;
+    margin-bottom: 0px;}
+
+.project-card {margin-bottom: 24px;}
+
+.project-card .card-info {width: 82%;
+    padding-top: 8px;
+    padding-right: 10px;
+    padding-bottom: 8px;
+    padding-left: 10px;}
+
+.project-card .card-info h3 {font-size: 15px;
+    line-height: 19px;
+    margin-top: 4px;
+    margin-bottom: 4px;}
+
+.project-card p.label {font-size: 10px;
+    line-height: 14px;}
+
+/* medium - 501 to 660px */
+@media (min-width: 501px) {
+
+.projects-intro {padding-left: 30px;
+    padding-right: 30px;}
+
+.projects-intro h1 {font-size: 56px;}
+
+p.intro-text {font-size: 15px;
+    width: 75%;}
+
+.project-card {margin-bottom: 30px;}
+
+.project-card .card-info {width: 62%;}
+
+.project-card .card-info h3 {font-size: 18px;
+    line-height: 23px;}
+
+.project-card p.label {font-size: 11px;
+    line-height: 16px;}
+
+}
+
+/* large - 661 to 999px */
+@media (min-width: 661px) {
+
+.projects-intro {padding-top: 50px;
+    padding-left: 40px;
+    padding-right: 40px;}
+
+.projects-intro h1 {font-size: 68px;}
+
+p.intro-text {width: 50%;}
+
+.project-card {margin-bottom: 40px;}
+
+.project-card .card-info {width: 48%;}
+
+.project-card .card-info h3 {font-size: 22px;
+    line-height: 28px;}
+
+}
+
+/* extra large - 1000px and up - sizes in vw to match the Figma frame */
+@media (min-width: 1000px) {
+
+.projects-intro {padding-top: 4.5vw;
+    padding-left: 11%;
+    padding-right: 11%;}
+
+p.page-label {font-size: 1.1vw;
+    line-height: 1.5vw;}
+
+.projects-intro h1 {font-size: 6.8vw;
+    margin-bottom: 2vw;}
+
+p.intro-text {font-size: 1.25vw;
+    line-height: 2.1vw;
+    width: 35%;}
+
+.project-list {padding-top: 4vw;}
+
+.project-card {margin-bottom: 5vw;}
+
+.project-card .card-info {width: 44%;
+    min-height: 48%;
+    padding: 1vw;}
+
+.project-card .card-info h3 {font-size: 2.2vw;
+    line-height: 1.2;
+    margin-top: 0.6vw;
+    margin-bottom: 0.6vw;}
+
+.project-card p.label {font-size: 0.95vw;
+    line-height: 1.4vw;}
+
+}
+
+/*
+***************************************
+CSS for the CREATIVE page (creative.html)
+***************************************
+*/
+
+/* small - default - less than 501px - no media query */
+.gallery-section {padding-top: 20px;
+    padding-bottom: 10px;}
+
+h2.gallery-label {font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 22px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #F5B942;
+    margin-top: 0px;
+    margin-bottom: 20px;}
+
+.art {margin-bottom: 18px;}
+
+.tall-phone {height: 120vw;}
+
+.tall-phone img {height: 100%;
+    object-fit: cover;}
+
+/* medium and up - 501px and up */
+@media (min-width: 501px) {
+
+.gallery {display: flex;
+    justify-content: space-between;
+    align-items: flex-start;}
+
+.g-row {display: flex;
+    justify-content: space-between;}
+
+.art {flex: none;
+    margin-bottom: 0px;}
+
+.art img {height: 100%;
+    object-fit: cover;}
+
+.tall-phone {height: auto;} /* undo the phone-only height */
+
+/* graphic design widths */
+.design-col-1 {width: 31.1%;}
+.design-col-2 {width: 39.8%;}
+.design-col-3 {width: 22.4%;}
+
+/* visual art widths */
+.art-left {width: 21.6%;}
+.art-right {width: 76.2%;}
+.art-disco {width: 35.7%;}
+.art-zebra {width: 59.5%;}
+.art-gold {width: 57.4%;}
+.art-sunset {width: 38.2%;}
+
+
+.short {height: 14.4vw;}
+.stack-top {margin-bottom: 2.3vw;}
+.design-tall {height: 31.1vw;}
+
+.art-row-1 {height: 22.6vw;}
+.row-top {margin-bottom: 2vw;}
+.art-row-2 {height: 20.8vw;}
+.art-tall {height: 45.4vw;}
+
+.gallery-section {padding-top: 30px;
+    padding-bottom: 20px;}
+
+h2.gallery-label {margin-bottom: 24px;}
+
+}
+
+/* large - 661 to 999px */
+@media (min-width: 661px) {
+
+h2.gallery-label {font-size: 18px;}
+
+.gallery-section {padding-top: 40px;}
+
+}
+
+/* extra large - 1000px and up - sizes in vw to match the Figma frame */
+@media (min-width: 1000px) {
+
+.gallery-section {padding-top: 4.5vw;
+    padding-bottom: 0px;
+    padding-left: 11%;
+    padding-right: 11%;}
+
+h2.gallery-label {font-size: 1.6vw;
+    line-height: 2.2vw;
+    margin-bottom: 2.8vw;}
+
+.short {height: 12.5vw;}
+.stack-top {margin-bottom: 2vw;}
+.design-tall {height: 27vw;}
+
+.art-row-1 {height: 19.6vw;}
+.row-top {margin-bottom: 1.7vw;}
+.art-row-2 {height: 18vw;}
+.art-tall {height: 39.3vw;}
+
+
+.gallery-section + #contact {padding-top: 8vw;}
+
+}
+
+/*
+***************************************
+CSS for the LIGHTHUB case study page (lighthub.html)
+***************************************
+*/
+
+/* small - default - less than 501px - no media query */
+
+/* orange title band */
+.case-hero {background-color: #FF6E2F;
+    padding-top: 26px;
+    padding-right: 24px;
+    padding-bottom: 32px;
+    padding-left: 24px;}
+
+a.back-link:link, a.back-link:visited {font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    color: #FEFCF6;
+    text-decoration: none;}
+
+a.back-link:hover {color: #1A1917;}
+
+a.back-link:active {color: #1A1917;
+    font-style: normal;}
+
+.back-link i {font-size: 20px;
+    margin-right: 10px;
+    position: relative;
+    top: 2px;}
+
+p.case-label {font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #FFE1D1;
+    margin-top: 30px;
+    margin-bottom: 6px;}
+
+.case-hero h1 {font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 1.2;
+    color: #FEFCF6;
+    margin-top: 0px;
+    margin-bottom: 22px;}
+
+.case-meta p {font-size: 13px;
+    line-height: 20px;
+    color: #FEFCF6;
+    margin-top: 0px;
+    margin-bottom: 6px;}
+
+.case-meta strong {font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-right: 8px;}
+
+/* shared look for every section on this page */
+.overview h2, .research h2, .process h2, .case-section h2 {color: #1A1917;
+    margin-bottom: 18px;}
+
+.case-section {padding-top: 40px;
+    padding-bottom: 30px;}
+
+/* the sticky header would cover a section's heading after a jump, so stop a little below it */
+#process, .case-section {scroll-margin-top: 70px;}
+
+.band-grey {background-color: #F4F4F4;}
+
+.band-dark {background-color: #474747;}
+
+p.case-text {font-size: 14px;
+    line-height: 24px;
+    color: #1A1917;
+    margin-top: 0px;
+    margin-bottom: 24px;}
+
+.band-dark p.case-text {color: #FEFCF6;}
+
+img.case-img {margin-left: auto;
+    margin-right: auto;}
+
+/* "Back to Process" link - sits on the right under each section */
+.back-row {text-align: right;
+    margin-top: 24px;}
+
+a.back-to-process:link, a.back-to-process:visited {font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px;
+    color: #FF6E2F;
+    text-decoration: underline;}
+
+a.back-to-process:hover {color: #F5B942;}
+
+a.back-to-process:active {color: #F5B942;
+    font-style: normal;}
+
+/* my up-arrow svg next to "Back to Process" and "Back to Top" */
+img.arrow-icon {display: inline-block;
+    width: auto;
+    height: 18px;
+    margin-left: 8px;
+    vertical-align: -3px;}
+
+/* overview */
+.overview {padding-top: 40px;}
+
+.overview-text p {font-size: 14px;
+    line-height: 24px;
+    color: #1A1917;
+    margin: 0px;}
+
+img.overview-img {width: 90%;
+    margin-top: 30px;
+    margin-left: auto;
+    margin-right: auto;}
+
+/* research question */
+.research {background-color: #F4F4F4;
+    padding-top: 40px;
+    padding-bottom: 40px;}
+
+.research-card {background-color: #474747;
+    border-radius: 24px;
+    padding-top: 26px;
+    padding-right: 22px;
+    padding-bottom: 26px;
+    padding-left: 22px;}
+
+.research-card p {font-size: 16px;
+    line-height: 26px;
+    text-align: center;
+    color: #FEFCF6;
+    margin: 0px;}
+
+/* process - numbered circles that link to each section */
+.process {padding-top: 40px;
+    padding-bottom: 40px;}
+
+.steps {display: flex;
+    justify-content: space-between;
+    align-items: flex-start;}
+
+a.step {display: block;
+    width: 36px;
+    text-align: center;
+    text-decoration: none;}
+
+.step-circle {display: block;
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    border-radius: 50%;
+    background-color: #474747;
+    color: #FEFCF6;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    margin-left: auto;
+    margin-right: auto;}
+
+a.step:hover .step-circle {background-color: #FF6E2F;} /* circle turns orange on hover */
+
+.step-label {display: none; /* hidden on phones - there is no room */
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 11px;
+    line-height: 14px;
+    font-weight: 600;
+    color: #1A1917;
+    margin-top: 10px;}
+
+.step-arrow {font-size: 22px;
+    line-height: 36px;
+    color: #1A1917;}
+
+/* 1. user research */
+.research-section {padding-bottom: 0px;} /* so the people icons sit on the bottom edge */
+
+.research-bottom {display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 20px;}
+
+img.interviewees {display: block;
+    width: 45%;
+    height: auto;}
+
+.research-bottom .back-to-process {margin-bottom: 30px;}
+
+/* 2. findings - dark band */
+.band-dark h2.findings-heading {color: #FF6E2F;}
+
+.finding {margin-top: 30px;}
+
+p.finding-number {font-size: 48px;
+    line-height: 1;
+    font-weight: 700;
+    color: #636363;
+    margin-top: 0px;
+    margin-bottom: 8px;}
+
+h3.finding-title {background-color: #D9D9D9;
+    border-radius: 10px; /* less rounded, like the Figma */
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #3B2A20;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    padding-top: 10px;
+    padding-right: 18px;
+    padding-bottom: 10px;
+    padding-left: 18px;}
+
+.finding-content p {font-size: 14px;
+    line-height: 24px;
+    color: #FEFCF6;
+    margin-top: 0px;
+    margin-bottom: 20px;}
+
+.finding-content img {width: 60%;
+    margin-left: auto;
+    margin-right: auto;}
+
+.finding-content img.finding-img-4 {width: 32%;} /* one phone, so it is narrower */
+
+.findings-end {border-top: 1px solid #8A8A8A;
+    margin-top: 30px;
+    padding-top: 20px;}
+
+/* 5. final prototype */
+p.small-label {font-size: 13px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #6B6560;
+    margin-top: 10px;
+    margin-bottom: 12px;}
+
+/* before and after bands */
+.compare {padding-top: 30px;
+    padding-bottom: 30px;}
+
+p.compare-label {font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #1A1917;
+    margin-top: 0px;
+    margin-bottom: 16px;}
+
+.band-dark p.compare-label {color: #FEFCF6;}
+
+/* 6. final presentation */
+p.result-banner {background-color: #FF6E2F;
+    border-radius: 30px;
+    font-size: 15px;
+    line-height: 22px;
+    font-weight: 600;
+    text-align: center;
+    color: #FEFCF6;
+    margin-top: 36px;
+    margin-bottom: 0px;
+    padding-top: 22px;
+    padding-right: 24px;
+    padding-bottom: 22px;
+    padding-left: 24px;}
+
+/* call to action band */
+.case-cta {background-color: #474747;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;}
+
+.case-cta h2 {color: #FEFCF6;
+    font-size: 28px;
+    line-height: 1.2;}
+
+p.cta-label {font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #FEFCF6;
+    margin-top: 26px;
+    margin-bottom: 4px;}
+
+p.cta-email {font-size: 20px;
+    margin: 0px;}
+
+.cta-email a:link, .cta-email a:visited {color: #F5B942;
+    text-decoration: none;}
+
+.cta-email a:hover {color: #FEFCF6;}
+
+/* medium - 501 to 660px */
+@media (min-width: 501px) {
+
+.case-hero {padding-left: 30px;
+    padding-right: 30px;}
+
+.case-hero h1 {font-size: 34px;}
+
+a.step {width: 74px;}
+
+.step-label {display: block;}
+
+p.case-text, .overview-text p, .finding-content p {font-size: 15px;
+    line-height: 25px;}
+
+img.interviewees {width: 35%;}
+
+img.overview-img {width: 70%;}
+
+.finding-content img {width: 45%;}
+
+.finding-content img.finding-img-4 {width: 24%;}
+
+.case-cta h2 {font-size: 32px;}
+
+}
+
+/* large - 661 to 999px */
+@media (min-width: 661px) {
+
+#process, .case-section {scroll-margin-top: 80px;}
+
+.case-hero {padding-top: 36px;
+    padding-bottom: 44px;
+    padding-left: 40px;
+    padding-right: 40px;}
+
+.case-hero h1 {font-size: 40px;}
+
+.case-meta {display: flex;}
+
+.case-meta p {margin-right: 8%;
+    margin-bottom: 0px;}
+
+/* overview: text left, phone picture right, touching the top and bottom of the band */
+.overview {display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 0px;
+    padding-bottom: 0px;}
+
+.overview-text {width: 50%;
+    padding-top: 40px;
+    padding-bottom: 40px;}
+
+img.overview-img {width: 40%;
+    margin: 0px;}
+
+.case-section {padding-top: 50px;
+    padding-bottom: 40px;}
+
+.research-section {padding-bottom: 0px;}
+
+img.research-map {width: 75%;}
+
+img.interviewees {width: 28%;}
+
+
+
+.band-dark p.case-text {margin-bottom: 40px;}
+
+.finding {display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 0px;}
+
+h3.finding-title {margin-bottom: 0px;}
+
+p.finding-number {width: 14%;
+    font-size: 60px;}
+
+.finding-body {width: 84%;}
+
+.finding-content {display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 28vw;}
+
+.finding-content p {width: 60%;
+    margin-bottom: 0px;
+    padding-left: 18px;}
+
+.finding-content img {width: auto;
+    margin: 0px;}
+
+/* #1 and #3 hang from the pill above, #2 floats in the middle, #4 sits on the line below */
+.finding-content img.finding-img-1 {height: 100%;
+    align-self: flex-start;}
+
+.finding-content img.finding-img-2 {height: 65%;
+    align-self: center;}
+
+.finding-content img.finding-img-3 {height: 94%;
+    align-self: flex-start;}
+
+.finding-content img.finding-img-4 {width: auto;
+    height: 82%;
+    align-self: flex-end;}
+
+.findings-end {margin-top: 0px;
+    margin-left: 16%;}
+
+img.ia-map {width: 85%;}
+
+img.wireframes-img {width: 80%;}
+
+img.design-system {width: 55%;}
+
+/* before / after: label on the left, screens on the right */
+.compare {display: flex;
+    justify-content: space-between;
+    align-items: center;}
+
+p.compare-label {width: 15%;
+    margin-bottom: 0px;}
+
+img.before-img {width: 68%;
+    margin-right: auto;
+    margin-left: 6%;}
+
+img.after-img {width: 82%;}
+
+}
+
+/* extra large - 1000px and up - sizes in vw to match the Figma frame */
+@media (min-width: 1000px) {
+
+#process, .case-section {scroll-margin-top: min(9.5vw, 14.63vh);}
+
+.case-hero {padding-top: 5.5vw;
+    padding-right: 11%;
+    padding-bottom: 6.5vw;
+    padding-left: 11%;}
+
+a.back-link:link, a.back-link:visited {font-size: 1.45vw;}
+
+.back-link i {font-size: 2vw;
+    margin-right: 1.2vw;}
+
+p.case-label {font-size: 1.35vw;
+    line-height: 1.8vw;
+    margin-top: 5vw;
+    margin-bottom: 0.6vw;}
+
+.case-hero h1 {font-size: 3.5vw;
+    margin-bottom: 5vw;}
+
+.case-meta p {font-size: 1.05vw;
+    line-height: 1.5vw;
+    margin-right: 6%;}
+
+.case-meta strong {font-size: 1.05vw;
+    margin-right: 0.6vw;}
+
+.overview h2, .research h2, .process h2, .case-section h2 {font-size: 3.4vw;
+    margin-bottom: 3vw;}
+
+.overview, .research, .process, .case-section, .compare {padding-left: 12%;
+    padding-right: 12%;}
+
+.overview {padding-top: 0px;
+    padding-bottom: 0px;}
+
+.overview-text {width: 44%;
+    padding-top: 6vw;
+    padding-bottom: 6vw;}
+
+.overview-text p, p.case-text, .finding-content p {font-size: 1.2vw;
+    line-height: 2.25vw;}
+
+img.overview-img {width: 38%;}
+
+.research {padding-top: 6vw;
+    padding-bottom: 6.5vw;
+    padding-left: 11%;}
+
+.research h2 {margin-left: 1.2%;}
+
+.research-card {border-radius: 3vw;
+    padding-top: 4.5vw;
+    padding-right: 6vw;
+    padding-bottom: 4.5vw;
+    padding-left: 6vw;}
+
+.research-card p {font-size: 1.85vw;
+    line-height: 2.9vw;}
+
+.process {padding-top: 6vw;
+    padding-bottom: 6vw;
+    padding-left: 11%;}
+
+.process h2 {margin-left: 1.2%;}
+
+a.step {width: 11vw;}
+
+.step-circle {width: 5vw;
+    height: 5vw;
+    line-height: 5vw;
+    font-size: 1.8vw;}
+
+.step-label {font-size: 1.25vw;
+    line-height: 1.55vw;
+    margin-top: 2vw;}
+
+.step-arrow {font-size: 3vw;
+    line-height: 5vw;}
+
+.case-section {padding-top: 6vw;
+    padding-bottom: 5vw;}
+
+p.case-text {margin-bottom: 3vw;}
+
+a.back-to-process:link, a.back-to-process:visited {font-size: 1.6vw;}
+
+img.arrow-icon {height: 1.9vw;
+    margin-left: 1vw;
+    vertical-align: -0.35vw;}
+
+.back-row {margin-top: 3vw;}
+
+.research-section {padding-bottom: 0px;}
+
+img.research-map {width: 69%;}
+
+.research-bottom {margin-top: 1vw;}
+
+img.interviewees {width: 25%;}
+
+.research-bottom .back-to-process {margin-bottom: 4vw;}
+
+.band-dark p.case-text {margin-bottom: 6vw;}
+
+p.finding-number {font-size: 7.3vw;
+    margin-top: -0.6vw;}
+
+h3.finding-title {font-size: 1.55vw;
+    border-radius: 1.2vw;
+    padding-top: 1.2vw;
+    padding-right: 2.6vw;
+    padding-bottom: 1.2vw;
+    padding-left: 2.6vw;}
+
+.finding-content p {width: 58%;
+    padding-left: 2.6vw;}
+
+.finding-content {height: 21.6vw;}
+
+.findings-end {padding-top: 2vw;}
+
+img.ia-map {width: 83%;}
+
+img.wireframes-img {width: 78%;}
+
+p.small-label {font-size: 1.5vw;
+    margin-top: 2vw;
+    margin-bottom: 1.6vw;}
+
+img.design-system {width: 49%;}
+
+.compare {padding-top: 3.5vw;
+    padding-bottom: 3.5vw;}
+
+p.compare-label {font-size: 1.55vw;}
+
+p.result-banner {font-size: 1.55vw;
+    line-height: 2.1vw;
+    border-radius: 3vw;
+    margin-top: 5vw;
+    margin-bottom: 0px;
+    padding-top: 2.7vw;
+    padding-right: 10vw;
+    padding-bottom: 2.7vw;
+    padding-left: 10vw;}
+
+.case-cta {padding-top: 6.5vw;
+    padding-bottom: 6.5vw;}
+
+.case-cta h2 {font-size: 3.4vw;}
+
+p.cta-label {font-size: 1.05vw;
+    margin-top: 3.5vw;
+    margin-bottom: 0.4vw;}
+
+p.cta-email {font-size: 2.6vw;}
+
+}
+
+/* makes a whole project card clickable when it is a link (used on projects.html) */
+a.card {display: block;
+    text-decoration: none;}
